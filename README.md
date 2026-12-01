@@ -29,13 +29,16 @@ placeholders below. No build step, no dependencies — open the file in a browse
 | `{{ISSUE_NO}}` / `{{SOURCE_COUNT}}` / `{{READ_TIME}}` | Hero meta column |
 | `{{DIGEST_LEDE}}` | 2–3 sentence hook |
 | `{{HERO_IMAGE}}` | Path or data URI; auto-desaturated by CSS |
-| `{{EXECUTIVE_SUMMARY}}` | One paragraph, what matters today |
-| `{{ITEM_*}}` | One story: title, source, tag, summary, url |
-| `{{FEATURE_*}}` | Deep-dive title, body, corner stamp |
+| `{{ITEM_*_A/_B}}` | Two stories per row: title, source, tag, summary, url, color |
+| `{{RELEASE_*}}` | One tool update per row: tool, summary, url |
+| `{{PATTERN_*}}` | Pattern Watch: name, product, body, use-when, url |
+| `{{COMMUNITY_*_A/_B}}` | Two community items per row |
+| `{{TOOL_*_A/_B/_C}}` | Three tools per row |
+| `{{LONGREAD_*}}` | Long Read: title, source line, why, url |
 | `{{ARCHIVE_URL}}`, `{{FOOTER_LEFT}}`, `{{FOOTER_RIGHT}}` | Footer bits |
 
-Repeat the block between `<!-- ITEM_TEMPLATE_START -->` and `ITEM_TEMPLATE_END`
-once per story. The grid auto-fits; 3–5 items per row-width looks right.
+Repeat each `*_ROW_START` … `*_ROW_END` block once per row. Delete the whole
+`RELEASE_SECTION` when there are no releases.
 
 Any unreplaced `{{...}}` renders literally — grep for `{{` before publishing.
 The email workflow hard-fails on leftover placeholders, so a half-filled digest
