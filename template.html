@@ -55,33 +55,99 @@
     <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Signals</div>
   </td></tr>
 
-  <!-- ITEM_TEMPLATE_START — duplicate this whole <tr> once per article -->
-  <tr><td class="pad" style="padding:26px 40px;border-bottom:1px solid #d4d4d4;">
-    <div style="width:12px;height:12px;background:{{ITEM_COLOR}};font-size:0;line-height:0;margin-bottom:16px;">&nbsp;</div>
-    <div style="font-size:16px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{ITEM_TITLE}}</div>
-    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:12px 0 2px 0;">{{ITEM_SOURCE}} &nbsp;·&nbsp; {{ITEM_TAG}}</div>
-    <div style="padding-top:10px;">{{ITEM_SUMMARY}}</div>
-    <a class="more" href="{{ITEM_URL}}" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+  <!-- ITEM_ROW_START — one row holds TWO articles; duplicate per pair.
+       Odd number of articles? Keep the second <td> for spacing, but DELETE everything
+       inside it — every div and the anchor — leaving just &nbsp;. -->
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:{{ITEM_COLOR_A}};font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{ITEM_TITLE_A}}</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">{{ITEM_SOURCE_A}} &nbsp;·&nbsp; {{ITEM_TAG_A}}</div>
+          <div style="padding-top:10px;">{{ITEM_SUMMARY_A}}</div>
+          <a class="more" href="{{ITEM_URL_A}}" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:{{ITEM_COLOR_B}};font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{ITEM_TITLE_B}}</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">{{ITEM_SOURCE_B}} &nbsp;·&nbsp; {{ITEM_TAG_B}}</div>
+          <div style="padding-top:10px;">{{ITEM_SUMMARY_B}}</div>
+          <a class="more" href="{{ITEM_URL_B}}" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
   </td></tr>
-  <!-- ITEM_TEMPLATE_END -->
+  <!-- ITEM_ROW_END -->
 
-  <!-- ============ DEEP DIVE ============ -->
+  <!-- MODEL_SECTION_START — delete this whole section, markers included, if no row could be verified -->
+  <!-- ============ MODEL CHECK ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Model Check</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Which model leads right now, by job</div>
+  </td></tr>
+  <!-- MODEL_ROW_START — duplicate this whole <tr> once per task -->
+  <tr><td class="pad" style="padding:16px 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;">{{MODEL_TASK}}</td>
+        <td class="col" valign="top" style="padding:0;">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">{{MODEL_NAME}}</div>
+          <div style="padding-top:4px;">{{MODEL_NOTE}} &nbsp;<a class="more" href="{{MODEL_URL}}" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Source</a></div>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <!-- MODEL_ROW_END -->
+  <!-- MODEL_SECTION_END -->
+
+  <!-- ============ PATTERN WATCH ============ -->
   <tr><td style="background:#050505;padding:0;">
     <img src="{{FEATURE_IMAGE}}" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
   </td></tr>
   <tr><td class="pad" style="background:#050505;padding:34px 40px 40px 40px;color:#e8e8e8;">
     <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">{{FEATURE_IMAGE_CREDIT}}</div>
-    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#8a8a8a;padding-bottom:20px;">Deep Dive</div>
-    <div style="font-size:26px;line-height:1.2;text-transform:uppercase;letter-spacing:0.03em;font-weight:300;color:#ffffff;padding-bottom:16px;">{{FEATURE_TITLE}}</div>
-    <div style="color:#e8e8e8;">{{FEATURE_BODY}}</div>
-    <div style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#8a8a8a;padding-top:24px;">{{FEATURE_STAMP}}</div>
+    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#8a8a8a;padding-bottom:20px;">Pattern Watch</div>
+    <div style="font-size:26px;line-height:1.2;text-transform:uppercase;letter-spacing:0.03em;font-weight:300;color:#ffffff;padding-bottom:10px;">{{PATTERN_NAME}}</div>
+    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#8a8a8a;padding-bottom:18px;">Spotted in {{PATTERN_PRODUCT}}</div>
+    <div style="color:#e8e8e8;">{{PATTERN_BODY}}</div>
+    <div style="color:#e8e8e8;padding-top:14px;"><span style="color:#f4c046;font-weight:700;">Use it when</span> &nbsp;{{PATTERN_USE_WHEN}}</div>
+    <a class="more" href="{{PATTERN_URL}}" style="display:inline-block;margin-top:18px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#ffffff;text-decoration:none;border-bottom:1px solid #ffffff;padding-bottom:3px;">See it</a>
   </td></tr>
 
-  <!-- ============ DAILY TIP ============ -->
-  <tr><td class="pad" style="background:#f4c046;padding:32px 40px;color:#0a0a0a;">
-    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;font-weight:700;padding-bottom:12px;">Daily Tip</div>
-    <div style="color:#0a0a0a;">{{DAILY_TIP}}</div>
+  <!-- ============ MADE WITH AI ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Made with AI</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Cool things people made on the web this week</div>
   </td></tr>
+
+  <!-- MADE_ROW_START — one row holds THREE items. Fewer than three? Keep the leftover
+       <td>s for spacing, but DELETE everything inside them, leaving just &nbsp;. -->
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{MADE_TITLE_A}}</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">{{MADE_MAKER_A}}</div>
+          <div style="padding-top:10px;">{{MADE_SUMMARY_A}}</div>
+          <a class="more" href="{{MADE_URL_A}}" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{MADE_TITLE_B}}</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">{{MADE_MAKER_B}}</div>
+          <div style="padding-top:10px;">{{MADE_SUMMARY_B}}</div>
+          <a class="more" href="{{MADE_URL_B}}" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 0 26px 18px;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{MADE_TITLE_C}}</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">{{MADE_MAKER_C}}</div>
+          <div style="padding-top:10px;">{{MADE_SUMMARY_C}}</div>
+          <a class="more" href="{{MADE_URL_C}}" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <!-- MADE_ROW_END -->
 
   <!-- ============ FROM THE COMMUNITY ============ -->
   <tr><td style="padding:0;">
@@ -153,6 +219,15 @@
     </table>
   </td></tr>
   <!-- TOOL_ROW_END -->
+
+  <!-- ============ LONG READ ============ -->
+  <tr><td class="pad" style="background:#f4c046;padding:32px 40px;color:#0a0a0a;">
+    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;font-weight:700;padding-bottom:14px;">Long Read</div>
+    <div style="font-size:18px;line-height:1.3;text-transform:uppercase;letter-spacing:0.03em;color:#0a0a0a;">{{LONGREAD_TITLE}}</div>
+    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#3a3a3a;padding:10px 0 0 0;">{{LONGREAD_SOURCE}}</div>
+    <div style="color:#0a0a0a;padding-top:12px;">{{LONGREAD_WHY}}</div>
+    <a class="more" href="{{LONGREAD_URL}}" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read it</a>
+  </td></tr>
 
   <!-- ============ ARCHIVE ============ -->
   <tr><td class="pad" align="center" style="padding:40px;">

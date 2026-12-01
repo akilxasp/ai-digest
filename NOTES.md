@@ -55,7 +55,8 @@ column in the first web-only version.
 - Artwork: `assets/YYYY-MM-DD-{hero,feature,community}.jpg`, 1400×600
 - A digest with any `{{PLACEHOLDER}}` left in it is rejected by the workflow
   before sending — fail closed, on purpose
-- Sections in order: hero art, 6 articles, deep-dive art, analysis, daily tip,
+- Sections in order: hero art, 6 articles (3×2), model check (optional), feature art,
+  pattern watch, made with AI (1×3), community art, 4 community items (2×2), 3 tools (1×3), long read, archive
   community art, 4 community items (2×2), 3 tools (1×3), archive
 
 ## Manual operations
