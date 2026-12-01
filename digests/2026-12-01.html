@@ -4,13 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
-<title>PACING THE FRONTIER — AI Digest</title>
+<title>Agents get controls — AI Digest</title>
+<!--
+  EMAIL-SAFE BY CONSTRUCTION. This file is both the web page and the email body,
+  so it obeys email client rules:
+    - literal hex colors only, never CSS variables (Gmail strips them)
+    - tables for layout, never flex or grid (Gmail ignores both)
+    - styles inline on the element (Gmail drops much of <style>)
+    - no anchor-link nav, no position, no background-image, no filter
+  Images must be monochrome AT SOURCE — CSS grayscale filters do not survive.
+  The <style> block below is progressive enhancement for browsers only.
+  Nothing in it may be load-bearing.
+-->
 <style>
   body { margin: 0; }
   a.more:hover { opacity: .6; }
   @media (max-width: 620px) {
     .pad { padding: 24px !important; }
     .h1 { font-size: 34px !important; }
+    /* browsers stack multi-column rows; email clients keep the columns.
+       Stacked cells drop the vertical rule and take a horizontal one instead. */
     .col { display: block !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important;
            border-right: 0 !important; border-bottom: 1px solid #d4d4d4; }
   }
@@ -22,171 +35,221 @@
 
 <table role="presentation" width="700" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:700px;background:#ffffff;font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:13px;line-height:1.6;color:#0a0a0a;">
 
+  <!-- ============ HERO ============ -->
   <tr><td style="background:#050505;padding:0;">
     <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-01-hero.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
   </td></tr>
   <tr><td class="pad" style="background:#050505;padding:34px 40px 40px 40px;color:#e8e8e8;">
-    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">Panorama von Hamburg vom St. Georgs Thurm gesehen, by Gottheil, Poppel &amp; Kurz, 1860 — public domain, Wikimedia Commons</div>
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">Garratt articulated steam locomotive, elevation and plan drawing (Western Australian Government Railways class Msa), 1930, public domain, Wikimedia Commons</div>
     <div style="font-size:11px;letter-spacing:0.20em;text-transform:uppercase;color:#e8e8e8;font-weight:700;">AI Digest</div>
     <div style="font-size:10px;letter-spacing:0.20em;text-transform:uppercase;color:#8a8a8a;padding-top:22px;">// DAILY AI DIGEST — 01 DECEMBER 2026</div>
-    <div class="h1" style="font-size:46px;line-height:1.05;letter-spacing:0.02em;text-transform:uppercase;font-weight:300;color:#ffffff;padding:18px 0 22px 0;">PACING THE FRONTIER</div>
-    <div style="color:#e8e8e8;">Anthropic delayed its next model and OpenAI echoed the call to slow down, while Google reversed a disputed AI-training policy — the same week Amazon shipped three new AI-native office apps and Apple struck data deals to sharpen Siri. The labs arguing loudest for brakes are still racing to ship. Design news was thin today, so this issue leans AI and AI tools.</div>
+    <div class="h1" style="font-size:46px;line-height:1.05;letter-spacing:0.02em;text-transform:uppercase;font-weight:300;color:#ffffff;padding:18px 0 22px 0;">Agents get controls</div>
+    <div style="color:#e8e8e8;">Framer's agent now hands you real spacing, color and font controls inside the chat, while Amazon's new Quick apps let agents leave tracked changes, so reviewing what an agent did is becoming the design problem. Anthropic delaying its next model is the other side of the same trust question. Only five stories cleared the freshness bar today, and three are design.</div>
     <div style="color:#8a8a8a;font-size:11px;letter-spacing:0.06em;padding-top:30px;">
-      Issue 34 &nbsp;·&nbsp; 5 sources &nbsp;·&nbsp; 5 MIN
+      Issue 34 &nbsp;·&nbsp; 10 sources &nbsp;·&nbsp; 5 MIN
     </div>
   </td></tr>
 
+  <!-- ============ SIGNALS ============ -->
   <tr><td class="pad" style="padding:26px 40px 22px 40px;border-top:1px solid #d4d4d4;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
     <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Signals</div>
   </td></tr>
 
-  <tr><td class="pad" style="padding:26px 40px;border-bottom:1px solid #d4d4d4;">
-    <div style="width:12px;height:12px;background:#e94f37;font-size:0;line-height:0;margin-bottom:16px;">&nbsp;</div>
-    <div style="font-size:16px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Anthropic Delays Its Next Model As Amodei Calls For Laws To Slow The Frontier</div>
-    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:12px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI</div>
-    <div style="padding-top:10px;">Anthropic pushed its next model's pre-training back at least six weeks for security and alignment work, while CEO Dario Amodei proposed government-backed rules that would block any frontier model shipped without matching safety testing.</div>
-    <a class="more" href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+    <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#f4c046;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Framer Agent now shows design controls inside chat</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Framer &nbsp;·&nbsp; DESIGN</div>
+          <div style="padding-top:10px;">After a visual-change request, the Framer Agent shows interactive controls for spacing, colors, fonts, shadows and transitions that mirror the Properties panel, and can build custom controls that adjust several layers at once.</div>
+          <a class="more" href="https://www.framer.com/updates/agents-design-controls" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:#e94f37;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Anthropic delays its next model as Amodei calls for laws to slow the frontier</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI</div>
+          <div style="padding-top:10px;">Anthropic pushed pretraining of its next model back at least six weeks, to January, and moved over 100 technical staff to safety work. Amodei proposed a 60–90 day pause before frontier models help build successors.</div>
+          <a class="more" href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
   </td></tr>
-
-  <tr><td class="pad" style="padding:26px 40px;border-bottom:1px solid #d4d4d4;">
-    <div style="width:12px;height:12px;background:#3f88c5;font-size:0;line-height:0;margin-bottom:16px;">&nbsp;</div>
-    <div style="font-size:16px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">OpenAI Echoes Anthropic's Call To Pace AI, Minus The Details</div>
-    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:12px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI</div>
-    <div style="padding-top:10px;">Sam Altman and Greg Brockman backed the idea of capping how far superintelligence outpaces people as safety confidence allows, but offered no government role and no way to enforce it.</div>
-    <a class="more" href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+      <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#3f88c5;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Amazon launches AI-native Docs, Sheets and Slides</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI TOOLS</div>
+          <div style="padding-top:10px;">AWS announced Quick Docs, Sheets and Slides, where AI agents edit content, comment and make tracked changes. From $20 per user per month; Docs enters preview in December, Sheets and Slides follow in January.</div>
+          <a class="more" href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:#44bba4;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">ChatGPT's optical illusion ads give the wrong message about AI</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Creative Bloq &nbsp;·&nbsp; DESIGN</div>
+          <div style="padding-top:10px;">Creative Bloq criticises OpenAI's optical-illusion ad campaign for ChatGPT, asking why it leans on what the piece calls the worst aspect of generative AI.</div>
+          <a class="more" href="https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
   </td></tr>
-
-  <tr><td class="pad" style="padding:26px 40px;border-bottom:1px solid #d4d4d4;">
-    <div style="width:12px;height:12px;background:#44bba4;font-size:0;line-height:0;margin-bottom:16px;">&nbsp;</div>
-    <div style="font-size:16px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Google Backtracks On Controversial AI Training Policy</div>
-    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:12px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI</div>
-    <div style="padding-top:10px;">Google will decouple search history from AI model training and give users a standalone opt-out, reversing a policy that had trained on search history by default unless the feature was turned off entirely.</div>
-    <a class="more" href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+      <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#d81e5b;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">What is Hyperbaroque, the 'AI slop' trend that might actually be art?</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Creative Bloq &nbsp;·&nbsp; DESIGN</div>
+          <div style="padding-top:10px;">Creative Bloq looks at Hyperbaroque, an AI-generated maximalist style dismissed as slop, and asks whether it could become the next major artistic movement.</div>
+          <a class="more" href="https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">&nbsp;</td>
+      </tr>
+    </table>
   </td></tr>
-
-  <tr><td class="pad" style="padding:26px 40px;border-bottom:1px solid #d4d4d4;">
-    <div style="width:12px;height:12px;background:#f26419;font-size:0;line-height:0;margin-bottom:16px;">&nbsp;</div>
-    <div style="font-size:16px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Amazon Launches AI-Native Docs, Sheets, And Slides To Challenge Microsoft And Google</div>
-    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:12px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI TOOLS</div>
-    <div style="padding-top:10px;">AWS Quick now includes agentic Docs, Sheets, and Slides apps where AI agents can edit files and leave tracked changes directly; Docs enters preview this month at $20 per user per month.</div>
-    <a class="more" href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+  
+  <!-- ============ MODEL CHECK ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Model Check</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Which model leads right now, by job</div>
   </td></tr>
-
-  <tr><td class="pad" style="padding:26px 40px;border-bottom:1px solid #d4d4d4;">
-    <div style="width:12px;height:12px;background:#5762d5;font-size:0;line-height:0;margin-bottom:16px;">&nbsp;</div>
-    <div style="font-size:16px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Apple Strikes Deals With News Publishers To Make Siri AI More Useful</div>
-    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:12px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI TOOLS</div>
-    <div style="padding-top:10px;">Apple signed undisclosed-terms partnerships with AP, the BBC, CNN, The Guardian, The Washington Post, and others so Siri's AI answers can draw on current reporting instead of stale training data.</div>
-    <a class="more" href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+    <tr><td class="pad" style="padding:16px 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;">Image generation</td>
+        <td class="col" valign="top" style="padding:0;">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">GPT Image 2.6 Sunburst (max)</div>
+          <div style="padding-top:4px;">Elo 1266, 36 points clear of GPT Image 2.5 Sunburst (max). OpenAI, released November 2026; $210.72 per 1,000 images. &nbsp;<a class="more" href="https://artificialanalysis.ai/image/leaderboard/text-to-image" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Source</a></div>
+        </td>
+      </tr>
+    </table>
   </td></tr>
-
-  <tr><td class="pad" style="padding:26px 40px;border-bottom:1px solid #d4d4d4;">
-    <div style="width:12px;height:12px;background:#2e933c;font-size:0;line-height:0;margin-bottom:16px;">&nbsp;</div>
-    <div style="font-size:16px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">This Startup Uses AI To Predict Building And Bridge Collapses From Space</div>
-    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:12px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI TOOLS</div>
-    <div style="padding-top:10px;">Caelus Space raised $3M to sell AI analysis of satellite imagery that flags early structural instability in buildings, bridges, and roads, already running for three paying infrastructure and insurance customers.</div>
-    <a class="more" href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+      <tr><td class="pad" style="padding:16px 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;">Video generation</td>
+        <td class="col" valign="top" style="padding:0;">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Wan 3.0</div>
+          <div style="padding-top:4px;">Elo 1175 vs 1174 for Utopai X: a statistical tie. Alibaba model, $12.00 per minute of video. &nbsp;<a class="more" href="https://artificialanalysis.ai/video/leaderboard/text-to-video" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Source</a></div>
+        </td>
+      </tr>
+    </table>
   </td></tr>
-
+  
+  <!-- ============ PATTERN WATCH ============ -->
   <tr><td style="background:#050505;padding:0;">
     <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-01-feature.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
   </td></tr>
   <tr><td class="pad" style="background:#050505;padding:34px 40px 40px 40px;color:#e8e8e8;">
-    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">Panorama von Salzburg, by Beda Weinmann, circa 1860 — public domain, Wikimedia Commons</div>
-    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#8a8a8a;padding-bottom:20px;">Deep Dive</div>
-    <div style="font-size:26px;line-height:1.2;text-transform:uppercase;letter-spacing:0.03em;font-weight:300;color:#ffffff;padding-bottom:16px;">Slower Models, Faster Products</div>
-    <div style="color:#e8e8e8;">Three of today's six stories are frontier labs publicly arguing for restraint — Anthropic delaying a model, OpenAI backing a vaguer version of the same idea, Google walking back a data policy it got caught on. But the caution is coming from the same companies racing to ship: Amazon just launched three new AI-native office apps, and Apple is paying publishers so its assistant sounds more confident, not less. The community section points the same way — builders this week preferred small, inspectable AI, like on-device dictation cleanup or a full model running inside a browser tab, over anything that requires trusting a vendor's servers. Pacing the frontier and shipping the product turn out to be two different jobs, done by the same people, in the same week.</div>
-    <div style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#8a8a8a;padding-top:24px;">01 DECEMBER 2026</div>
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">All-steel main line passenger car design, South Australian Railways, 1923, public domain, Wikimedia Commons</div>
+    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#8a8a8a;padding-bottom:20px;">Pattern Watch</div>
+    <div style="font-size:26px;line-height:1.2;text-transform:uppercase;letter-spacing:0.03em;font-weight:300;color:#ffffff;padding-bottom:10px;">Diff-linked agent review cards</div>
+    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#8a8a8a;padding-bottom:18px;">Spotted in Linear</div>
+    <div style="color:#e8e8e8;">Linear's agent chat turns each proposed change into a review card that shows its status and lines changed. A still-working indicator stays pinned under your message until the agent finishes, and an Agent button on any diff opens the session that produced it. You can triage in the thread and only open the full diff when a card looks big.</div>
+    <div style="color:#e8e8e8;padding-top:14px;"><span style="color:#f4c046;font-weight:700;">Use it when</span> &nbsp;an agent makes several edits and the user needs to triage them without leaving the conversation.</div>
+    <a class="more" href="https://linear.app/changelog" style="display:inline-block;margin-top:18px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#ffffff;text-decoration:none;border-bottom:1px solid #ffffff;padding-bottom:3px;">See it</a>
   </td></tr>
 
-  <tr><td class="pad" style="background:#f4c046;padding:32px 40px;color:#0a0a0a;">
-    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;font-weight:700;padding-bottom:12px;">Daily Tip</div>
-    <div style="color:#0a0a0a;">When a lab delays a model release for safety work, like Anthropic did this week, treat it as a planning signal: assume today's model is what you'll have for a while, and spend the extra time tightening prompts and evals instead of waiting on the next release. And for anything sensitive, default to the on-device option when one exists — as this week's Hacker News builders did with local dictation cleanup and a browser-run model — since the everyday capability gap with the cloud has mostly closed, making the privacy essentially free.</div>
+  <!-- ============ MADE WITH AI ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Made with AI</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Cool things people made on the web this week</div>
   </td></tr>
 
+    <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Group chat where your AI talks behind your back</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Posted to Hacker News · 27 Nov</div>
+          <div style="padding-top:10px;">A static WhatsApp-style page: paste one prompt into ChatGPT and it stages a group chat where other AI models gossip about you. The format is the joke.</div>
+          <a class="more" href="https://construct22.com/" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px;border-right:1px solid #d4d4d4;">&nbsp;</td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 0 26px 18px;">&nbsp;</td>
+      </tr>
+    </table>
+  </td></tr>
+  
+  <!-- ============ FROM THE COMMUNITY ============ -->
   <tr><td style="padding:0;">
     <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-01-community.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
   </td></tr>
   <tr><td class="pad" style="padding:14px 40px 0 40px;">
-    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#8a8a8a;">Panorama in 1900, Cincinnati, U.S.A., Popular Graphic Arts, 1900 — public domain, Wikimedia Commons</div>
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#8a8a8a;">Panoramic view of Caracas, Venezuela, photograph by Juan José Benzo, circa 1900–1906, public domain, Wikimedia Commons</div>
   </td></tr>
   <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
     <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">From the Community</div>
     <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">What people are building and how they are working</div>
   </td></tr>
 
-  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
       <tr>
         <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
-          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Symphony Turns Coding Agents Into Ticket Workers</div>
-          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Hacker News<br>41 points · 13 comments</div>
-          <div style="padding-top:10px;">A self-hosted daemon that runs coding agents as ticket workers, sandboxing each turn in a cloned repo and pinging your phone when it needs an answer.</div>
-          <a class="more" href="https://news.ycombinator.com/item?id=50699367" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Claude and I found a dwarf planet candidate</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Hacker News<br>521 points · 195 comments</div>
+          <div style="padding-top:10px;">The author's Claude model spotted a bug in orbit code; after the fix they tested about 50 billion orbits against archive images, matched 13, and filed a ~590 km object with the Minor Planet Center.</div>
+          <a class="more" href="https://news.ycombinator.com/item?id=50693649" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
         </td>
         <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
-          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Dictate Cleans Up Speech Entirely On-Device</div>
-          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Hacker News<br>28 points · 5 comments</div>
-          <div style="padding-top:10px;">A free iPhone keyboard that transcribes speech on-device, then strips fillers and stutters with a tiny local LLM — nothing leaves the phone.</div>
-          <a class="more" href="https://news.ycombinator.com/item?id=50701582" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">I built an LLM where Gemini 4 wrote the initial weights as code</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Hacker News<br>496 points · 165 comments</div>
+          <div style="padding-top:10px;">An LLM-written compiler turns about 31.8B tokens of corpus statistics into frozen sparse tables, with a 103M-parameter net trained on top. Preprint, not peer-reviewed; code linked.</div>
+          <a class="more" href="https://news.ycombinator.com/item?id=50699217" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
         </td>
       </tr>
     </table>
   </td></tr>
-
-  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
-    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-      <tr>
-        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
-          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">A Browser Tab Now Runs Its Own 2B LLM</div>
-          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Hacker News<br>39 points · 13 comments</div>
-          <div style="padding-top:10px;">A ~76KB WebAssembly engine runs a 4-bit Qwen3.5-2B model straight in a browser tab at ~39 tok/s, no GPU or server involved.</div>
-          <a class="more" href="https://news.ycombinator.com/item?id=50673018" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
-        </td>
-        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
-          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">WebBrain Puts A Local LLM Behind The Wheel Of Your Browser</div>
-          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Hacker News<br>32 points · 13 comments</div>
-          <div style="padding-top:10px;">An open-source extension that lets local models via Ollama or llama.cpp click, type, and navigate pages — a self-hosted alternative to cloud browser agents.</div>
-          <a class="more" href="https://news.ycombinator.com/item?id=50684551" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
-        </td>
-      </tr>
-    </table>
-  </td></tr>
-
+  
+  <!-- ============ TOOLBOX ============ -->
   <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
     <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Toolbox</div>
     <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Software putting AI to work in the background</div>
   </td></tr>
 
-  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
       <tr>
         <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px 26px 0;border-right:1px solid #d4d4d4;">
-          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Granola</div>
-          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Meeting Notes · macOS</div>
-          <div style="padding-top:10px;">Quietly transcribes meetings in the background, then turns your rough typed notes into a clean, shareable summary.</div>
-          <a class="more" href="https://www.granola.ai" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Zush</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">File organiser · Mac, Windows</div>
+          <div style="padding-top:10px;">Reads file contents, renames messy files descriptively, sorts them into folders and tags them for Spotlight. Every change can be undone; handles design formats too.</div>
+          <a class="more" href="https://zushapp.com/" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
         </td>
         <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px;border-right:1px solid #d4d4d4;">
-          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Superhuman</div>
-          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Email · Mac / iOS / Web</div>
-          <div style="padding-top:10px;">Drafts replies in your voice, auto-summarizes long threads, and triages your inbox so email stops eating your morning.</div>
-          <a class="more" href="https://superhuman.com" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Glassmail</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Email client · Mac, iPhone, iPad</div>
+          <div style="padding-top:10px;">Native mail app whose on-device AI triages the inbox, summarises threads and drafts replies in your own writing style, offline.</div>
+          <a class="more" href="https://glassmail.app" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
         </td>
         <td class="col" width="33%" valign="top" style="width:33%;padding:26px 0 26px 18px;">
-          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Limitless</div>
-          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Personal Memory · Wearable / macOS</div>
-          <div style="padding-top:10px;">Records your meetings and conversations, then lets you search anything anyone said in plain language, instantly.</div>
-          <a class="more" href="https://www.limitless.ai" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Pauta</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Meeting transcription · Mac, Windows</div>
+          <div style="padding-top:10px;">Records meetings and voice notes, transcribes offline with speaker labels, then pulls out summaries, decisions and tasks. No bot joins the call.</div>
+          <a class="more" href="https://www.pauta-ai.com/en" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
         </td>
       </tr>
     </table>
   </td></tr>
+  
+  <!-- ============ LONG READ ============ -->
+  <tr><td class="pad" style="background:#f4c046;padding:32px 40px;color:#0a0a0a;">
+    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;font-weight:700;padding-bottom:14px;">Long Read</div>
+    <div style="font-size:18px;line-height:1.3;text-transform:uppercase;letter-spacing:0.03em;color:#0a0a0a;">Can AI generate good designs from raw user data?</div>
+    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#3a3a3a;padding:10px 0 0 0;">Megan Chan and Rachel Banawa · Nielsen Norman Group · 8 min</div>
+    <div style="color:#0a0a0a;padding-top:12px;">NN/g gave an AI model about 100 raw user comments per task, or the synthesized research findings, and had it design flight rebooking and checkout. Synthesized input scored 77.9% against 69.5% on the scorecard, a concrete argument for keeping researcher interpretation in the loop.</div>
+    <a class="more" href="https://www.nngroup.com/articles/raw-data-vs-synthesized-data/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read it</a>
+  </td></tr>
 
+  <!-- ============ ARCHIVE ============ -->
   <tr><td class="pad" align="center" style="padding:40px;">
     <a href="https://github.com/akilxasp/ai-digest/tree/main/digests" style="display:inline-block;border:1px solid #0a0a0a;border-radius:999px;padding:14px 34px;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;">Open archive</a>
   </td></tr>
 
+  <!-- ============ FOOTER ============ -->
   <tr><td class="pad" style="background:#050505;padding:26px 40px;color:#8a8a8a;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;">
     AI DIGEST — AUTOMATED DAILY BRIEF &nbsp;·&nbsp; 01 DECEMBER 2026
   </td></tr>
