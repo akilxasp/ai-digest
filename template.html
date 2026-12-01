@@ -80,23 +80,26 @@
   </td></tr>
   <!-- ITEM_ROW_END -->
 
-  <!-- RELEASE_SECTION_START — delete this whole section, markers included, if there are no releases -->
-  <!-- ============ RELEASE RADAR ============ -->
+  <!-- MODEL_SECTION_START — delete this whole section, markers included, if no row could be verified -->
+  <!-- ============ MODEL CHECK ============ -->
   <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
-    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Release Radar</div>
-    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">What changed this week in the tools you already use</div>
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Model Check</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Which model leads right now, by job</div>
   </td></tr>
-  <!-- RELEASE_ROW_START — duplicate this whole <tr> once per release -->
+  <!-- MODEL_ROW_START — duplicate this whole <tr> once per task -->
   <tr><td class="pad" style="padding:16px 40px;border-bottom:1px solid #d4d4d4;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
       <tr>
-        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:12px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">{{RELEASE_TOOL}}</td>
-        <td class="col" valign="top" style="padding:0;">{{RELEASE_SUMMARY}} &nbsp;<a class="more" href="{{RELEASE_URL}}" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Changelog</a></td>
+        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;">{{MODEL_TASK}}</td>
+        <td class="col" valign="top" style="padding:0;">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">{{MODEL_NAME}}</div>
+          <div style="padding-top:4px;">{{MODEL_NOTE}} &nbsp;<a class="more" href="{{MODEL_URL}}" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Source</a></div>
+        </td>
       </tr>
     </table>
   </td></tr>
-  <!-- RELEASE_ROW_END -->
-  <!-- RELEASE_SECTION_END -->
+  <!-- MODEL_ROW_END -->
+  <!-- MODEL_SECTION_END -->
 
   <!-- ============ PATTERN WATCH ============ -->
   <tr><td style="background:#050505;padding:0;">
@@ -111,6 +114,40 @@
     <div style="color:#e8e8e8;padding-top:14px;"><span style="color:#f4c046;font-weight:700;">Use it when</span> &nbsp;{{PATTERN_USE_WHEN}}</div>
     <a class="more" href="{{PATTERN_URL}}" style="display:inline-block;margin-top:18px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#ffffff;text-decoration:none;border-bottom:1px solid #ffffff;padding-bottom:3px;">See it</a>
   </td></tr>
+
+  <!-- ============ MADE WITH AI ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Made with AI</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Cool things people made on the web this week</div>
+  </td></tr>
+
+  <!-- MADE_ROW_START — one row holds THREE items. Fewer than three? Keep the leftover
+       <td>s for spacing, but DELETE everything inside them, leaving just &nbsp;. -->
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{MADE_TITLE_A}}</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">{{MADE_MAKER_A}}</div>
+          <div style="padding-top:10px;">{{MADE_SUMMARY_A}}</div>
+          <a class="more" href="{{MADE_URL_A}}" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{MADE_TITLE_B}}</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">{{MADE_MAKER_B}}</div>
+          <div style="padding-top:10px;">{{MADE_SUMMARY_B}}</div>
+          <a class="more" href="{{MADE_URL_B}}" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 0 26px 18px;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">{{MADE_TITLE_C}}</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">{{MADE_MAKER_C}}</div>
+          <div style="padding-top:10px;">{{MADE_SUMMARY_C}}</div>
+          <a class="more" href="{{MADE_URL_C}}" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <!-- MADE_ROW_END -->
 
   <!-- ============ FROM THE COMMUNITY ============ -->
   <tr><td style="padding:0;">

@@ -30,7 +30,8 @@ placeholders below. No build step, no dependencies — open the file in a browse
 | `{{DIGEST_LEDE}}` | 2–3 sentence hook |
 | `{{HERO_IMAGE}}` | Path or data URI; auto-desaturated by CSS |
 | `{{ITEM_*_A/_B}}` | Two stories per row: title, source, tag, summary, url, color |
-| `{{RELEASE_*}}` | One tool update per row: tool, summary, url |
+| `{{MODEL_*}}` | Model Check, one job per row: task, model, note, url |
+| `{{MADE_*_A/_B/_C}}` | Made with AI: title, maker, summary, url |
 | `{{PATTERN_*}}` | Pattern Watch: name, product, body, use-when, url |
 | `{{COMMUNITY_*_A/_B}}` | Two community items per row |
 | `{{TOOL_*_A/_B/_C}}` | Three tools per row |
@@ -38,7 +39,7 @@ placeholders below. No build step, no dependencies — open the file in a browse
 | `{{ARCHIVE_URL}}`, `{{FOOTER_LEFT}}`, `{{FOOTER_RIGHT}}` | Footer bits |
 
 Repeat each `*_ROW_START` … `*_ROW_END` block once per row. Delete the whole
-`RELEASE_SECTION` when there are no releases.
+`MODEL_SECTION` when no leaderboard row could be verified.
 
 Any unreplaced `{{...}}` renders literally — grep for `{{` before publishing.
 The email workflow hard-fails on leftover placeholders, so a half-filled digest
