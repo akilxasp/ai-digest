@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Labels and limits — AI Digest</title>
+<!--
+  EMAIL-SAFE BY CONSTRUCTION. This file is both the web page and the email body,
+  so it obeys email client rules:
+    - literal hex colors only, never CSS variables (Gmail strips them)
+    - tables for layout, never flex or grid (Gmail ignores both)
+    - styles inline on the element (Gmail drops much of <style>)
+    - no anchor-link nav, no position, no background-image, no filter
+  Images must be monochrome AT SOURCE — CSS grayscale filters do not survive.
+  The <style> block below is progressive enhancement for browsers only.
+  Nothing in it may be load-bearing.
+-->
+<style>
+  body { margin: 0; }
+  a.more:hover { opacity: .6; }
+  @media (max-width: 620px) {
+    .pad { padding: 24px !important; }
+    .h1 { font-size: 34px !important; }
+    /* browsers stack multi-column rows; email clients keep the columns.
+       Stacked cells drop the vertical rule and take a horizontal one instead. */
+    .col { display: block !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important;
+           border-right: 0 !important; border-bottom: 1px solid #d4d4d4; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#e8e8e8;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#e8e8e8;">
+<tr><td align="center" style="padding:0;">
+
+<table role="presentation" width="700" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:700px;background:#ffffff;font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:13px;line-height:1.6;color:#0a0a0a;">
+
+  <!-- ============ HERO ============ -->
+  <tr><td style="background:#050505;padding:0;">
+    <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-03-hero.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
+  </td></tr>
+  <tr><td class="pad" style="background:#050505;padding:34px 40px 40px 40px;color:#e8e8e8;">
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">New York City panorama, Irving Underhill, 1902, public domain, Wikimedia Commons</div>
+    <div style="font-size:11px;letter-spacing:0.20em;text-transform:uppercase;color:#e8e8e8;font-weight:700;">AI Digest</div>
+    <div style="font-size:10px;letter-spacing:0.20em;text-transform:uppercase;color:#8a8a8a;padding-top:22px;">// DAILY AI DIGEST — 3 DECEMBER 2026</div>
+    <div class="h1" style="font-size:46px;line-height:1.05;letter-spacing:0.02em;text-transform:uppercase;font-weight:300;color:#ffffff;padding:18px 0 22px 0;">Labels and limits</div>
+    <div style="color:#e8e8e8;">Today&rsquo;s thread is who sets the limits: Instagram will stop recommending unlabeled realistic AI images, Figma shows how it fences each agent&rsquo;s authority inside shared files, and ChatGPT&rsquo;s new assistants are built to ask before they act. Gemini 4 Live makes voice faster, and Mastodon hands feed control back to users. Six stories cleared the freshness bar, three of them design; the Model Check lost two rows because LMArena blocks automated fetches.</div>
+    <div style="color:#8a8a8a;font-size:11px;letter-spacing:0.06em;padding-top:30px;">
+      Issue 36 &nbsp;·&nbsp; 16 sources &nbsp;·&nbsp; 5 MIN
+    </div>
+  </td></tr>
+
+  <!-- ============ SIGNALS ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-top:1px solid #d4d4d4;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Signals</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#f4c046;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Gemini 4 Live cuts audio latency more than 3x</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Google &nbsp;·&nbsp; AI</div>
+          <div style="padding-top:10px;">Google's real-time voice model, with a Translate variant for 70+ languages, is live in the Gemini app, Translate and AI Studio. Developers get 2,000+ preset voices and proactive video; Google's eyewear launches December 10.</div>
+          <a class="more" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:#e94f37;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Instagram bans unlabeled realistic AI content from recommendations</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">The Verge &nbsp;·&nbsp; AI</div>
+          <div style="padding-top:10px;">Meta now requires labels on photorealistic AI images and makes unlabeled realistic AI content ineligible for recommendations. Creators are notified if it is restricted. The Verge doubts detection will be good enough.</div>
+          <a class="more" href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#3f88c5;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Mastodon redesigns its app around custom feeds</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">TechCrunch &nbsp;·&nbsp; DESIGN</div>
+          <div style="padding-top:10px;">Lists become &ldquo;custom feeds&rdquo;, pinned in the sidebar, with a simpler create flow and controls for what to exclude. Part of a wider push to give users control beyond the main feed.</div>
+          <a class="more" href="https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:#44bba4;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">How Figma secures its multiplayer agent platform</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Figma &nbsp;·&nbsp; AI TOOLS</div>
+          <div style="padding-top:10px;">Figma explains how agents in Make and the Figma agent run in sandboxes with narrow authority: what credentials they hold, where data can go, and how one collaborator's access stays separate from another's.</div>
+          <a class="more" href="https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#d81e5b;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Perplexity publishes postmortem of an AI-run attack</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI</div>
+          <div style="padding-top:10px;">An attacker using the open-source Cairn harness spent days gathering credentials, then tried to hijack Perplexity's Amazon Bedrock account. Perplexity held it off and found an exposed command server; two other firms were hit.</div>
+          <a class="more" href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:#8e6c8a;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Is Spotify's Wrapped behind-the-scenes a response to AI slop fears?</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Creative Bloq &nbsp;·&nbsp; DESIGN</div>
+          <div style="padding-top:10px;">Creative Bloq asks whether Spotify's making-of content for Wrapped is a bid to head off AI-slop allegations, or just an innocent peek behind the curtain.</div>
+          <a class="more" href="https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ MODEL CHECK ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Model Check</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Which model leads right now, by job</div>
+  </td></tr>
+  <tr><td class="pad" style="padding:16px 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;">Image generation</td>
+        <td class="col" valign="top" style="padding:0;">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">GPT Image 2.6 Sunburst (max)</div>
+          <div style="padding-top:4px;">Same #1 as yesterday. Elo 1266, 38 points ahead of GPT Image 2.5 Sunburst (max); $210.72 per 1,000 images. &nbsp;<a class="more" href="https://artificialanalysis.ai/image/leaderboard/text-to-image" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Source</a></div>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <tr><td class="pad" style="padding:16px 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;">Video generation</td>
+        <td class="col" valign="top" style="padding:0;">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Utopai X</div>
+          <div style="padding-top:4px;">New #1: Utopai X, edging Wan 3.0 (both Elo 1175, a tie). Utopai X has no API; Wan 3.0 costs $12.00 per minute. &nbsp;<a class="more" href="https://artificialanalysis.ai/video/leaderboard/text-to-video" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Source</a></div>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ PATTERN WATCH ============ -->
+  <tr><td style="background:#050505;padding:0;">
+    <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-03-feature.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
+  </td></tr>
+  <tr><td class="pad" style="background:#050505;padding:34px 40px 40px 40px;color:#e8e8e8;">
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">Dallas, Texas skyline (panorama), 1912, U.S. Copyright Office, public domain, Wikimedia Commons</div>
+    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#8a8a8a;padding-bottom:20px;">Pattern Watch</div>
+    <div style="font-size:26px;line-height:1.2;text-transform:uppercase;letter-spacing:0.03em;font-weight:300;color:#ffffff;padding-bottom:10px;">Ask first, then act</div>
+    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#8a8a8a;padding-bottom:18px;">Spotted in ChatGPT dots</div>
+    <div style="color:#e8e8e8;">ChatGPT dots take on ongoing jobs and check back instead of acting alone. Setup prompts open with questions about what you want and your budget; the refund prompt says &ldquo;ask me before starting a request&rdquo;. The dot does the watching and finding. You keep the go-ahead, so initiative sits with the agent and consent with the user.</div>
+    <div style="color:#e8e8e8;padding-top:14px;"><span style="color:#f4c046;font-weight:700;">Use it when</span> &nbsp;an assistant works in the background and its next step costs money or sends something on the user&rsquo;s behalf.</div>
+    <a class="more" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" style="display:inline-block;margin-top:18px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#ffffff;text-decoration:none;border-bottom:1px solid #ffffff;padding-bottom:3px;">See it</a>
+  </td></tr>
+
+  <!-- ============ MADE WITH AI ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Made with AI</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Cool things people made on the web this week</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">The Everhalls</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Glumlot · X</div>
+          <div style="padding-top:10px;">A two-minute AI short in the style of 1970s psychedelic sci-fi. It spread this week, even among people who dislike generative AI.</div>
+          <a class="more" href="https://thetab.com/filmshrine/2026/12/02/true-story-behind-viral-trippy-ai-film-glumlot/" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Kakapo recovery poster, as an SVG</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Simon Willison · blog</div>
+          <div style="padding-top:10px;">A 1970s-style poster made as SVG code by Gemini 4 Neon, with iteration prompts and full transcript. Code output means every edit stays editable.</div>
+          <a class="more" href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 0 26px 18px;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Microcontrôland</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Project author · Hacker News</div>
+          <div style="padding-top:10px;">A fictional country run by seven ESP32 microcontrollers, with its own daily newspaper. The author says a writing AI helped with the phrases.</div>
+          <a class="more" href="https://www.microcontroland.org/en/projet.html" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">See it</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ FROM THE COMMUNITY ============ -->
+  <tr><td style="padding:0;">
+    <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-03-community.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
+  </td></tr>
+  <tr><td class="pad" style="padding:14px 40px 0 40px;">
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#8a8a8a;">Barcelona Exposition panorama, 1929, photographer unknown, public domain, Wikimedia Commons</div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">From the Community</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">What people are building and how they are working</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Amber Eye: a Slay the Spire engine near top-level play</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Hacker News<br>166 points · 81 comments</div>
+          <div style="padding-top:10px;">An AlphaZero-style engine trained from scratch on one desktop in about a month. It won 90 of 100 sample games, and the author posted all of them.</div>
+          <a class="more" href="https://8e9f.github.io/amber_eye/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">The Big List of Slop</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Lobsters<br>164 points · 38 comments</div>
+          <div style="padding-top:10px;">A ranked catalogue of the slop patterns the author keeps finding in code, each with a remedy. Written without LLMs, per the author.</div>
+          <a class="more" href="https://ohadravid.github.io/posts/2026-11-list-of-slop/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ TOOLBOX ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Toolbox</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Software putting AI to work in the background</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Hexby</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Design canvas · web</div>
+          <div style="padding-top:10px;">Opens your codebase as a visual canvas; you describe a change and your Claude Code, Codex or Cursor agent edits it. Free in beta.</div>
+          <a class="more" href="https://hexby.ai" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Phanera</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Usability testing · web</div>
+          <div style="padding-top:10px;">Enter a URL and AI personas attempt tasks in a real browser, then report prioritised issues with screenshots and replays.</div>
+          <a class="more" href="https://devpost.com/software/phanera" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 0 26px 18px;">
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Localhero.ai</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Localisation · GitHub</div>
+          <div style="padding-top:10px;">A translation system that lives in your pull requests: on-brand AI translations on every PR, reviewed by your own team.</div>
+          <a class="more" href="https://localhero.ai" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ LONG READ ============ -->
+  <tr><td class="pad" style="background:#f4c046;padding:32px 40px;color:#0a0a0a;">
+    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;font-weight:700;padding-bottom:14px;">Long Read</div>
+    <div style="font-size:18px;line-height:1.3;text-transform:uppercase;letter-spacing:0.03em;color:#0a0a0a;">Anthropic &amp; OpenAI should release their secret internal models</div>
+    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#3a3a3a;padding:10px 0 0 0;">Dwarkesh Patel · Dwarkesh Podcast · 20 min</div>
+    <div style="color:#0a0a0a;padding-top:12px;">Patel argues that labs should close the gap between the models they use internally and the ones the public gets, tying it to calls for transparency and pacing the frontier. Off the design beaten track, but it frames what tools you will be handed next year.</div>
+    <a class="more" href="https://www.dwarkesh.com/p/no-internal-external-gap" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read it</a>
+  </td></tr>
+
+  <!-- ============ ARCHIVE ============ -->
+  <tr><td class="pad" align="center" style="padding:40px;">
+    <a href="https://github.com/akilxasp/ai-digest/tree/main/digests" style="display:inline-block;border:1px solid #0a0a0a;border-radius:999px;padding:14px 34px;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;">Open archive</a>
+  </td></tr>
+
+  <!-- ============ FOOTER ============ -->
+  <tr><td class="pad" style="background:#050505;padding:26px 40px;color:#8a8a8a;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;">
+    AI DIGEST — AUTOMATED DAILY BRIEF &nbsp;·&nbsp; 3 DECEMBER 2026
+  </td></tr>
+
+</table>
+
+</td></tr>
+</table>
+</body>
+</html>
