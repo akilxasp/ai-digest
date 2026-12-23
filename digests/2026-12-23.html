@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Agents Everywhere — AI Digest</title>
+<!--
+  EMAIL-SAFE BY CONSTRUCTION. This file is both the web page and the email body,
+  so it obeys email client rules:
+    - literal hex colors only, never CSS variables (Gmail strips them)
+    - tables for layout, never flex or grid (Gmail ignores both)
+    - styles inline on the element (Gmail drops much of <style>)
+    - no anchor-link nav, no position, no background-image, no filter
+  Images must be monochrome AT SOURCE — CSS grayscale filters do not survive.
+  The <style> block below is progressive enhancement for browsers only.
+  Nothing in it may be load-bearing.
+-->
+<style>
+  body { margin: 0; }
+  a.more:hover { opacity: .6; }
+  @media (max-width: 620px) {
+    .pad { padding: 24px !important; }
+    .h1 { font-size: 34px !important; }
+    /* browsers stack multi-column rows; email clients keep the columns.
+       Stacked cells drop the vertical rule and take a horizontal one instead. */
+    .col { display: block !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important;
+           border-right: 0 !important; border-bottom: 1px solid #d4d4d4; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#e8e8e8;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#e8e8e8;">
+<tr><td align="center" style="padding:0;">
+
+<table role="presentation" width="700" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:700px;background:#ffffff;font-family:'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:13px;line-height:1.6;color:#0a0a0a;">
+
+  <!-- ============ HERO ============ -->
+  <tr><td style="background:#050505;padding:0;">
+    <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-23-hero.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
+  </td></tr>
+  <tr><td class="pad" style="background:#050505;padding:34px 40px 40px 40px;color:#e8e8e8;">
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">Porto di Ancona, engraving, Luigi Vanvitelli, 1738, public domain, Wikimedia Commons</div>
+    <div style="font-size:11px;letter-spacing:0.20em;text-transform:uppercase;color:#e8e8e8;font-weight:700;">AI Digest</div>
+    <div style="font-size:10px;letter-spacing:0.20em;text-transform:uppercase;color:#8a8a8a;padding-top:22px;">// DAILY AI DIGEST — 23 DECEMBER 2026</div>
+    <div class="h1" style="font-size:46px;line-height:1.05;letter-spacing:0.02em;text-transform:uppercase;font-weight:300;color:#ffffff;padding:18px 0 22px 0;">Agents Everywhere</div>
+    <div style="color:#e8e8e8;">Agents moved into the places people already are: Devin on the phone, Meta's assistants negotiating with friends' assistants, Anthropic reporting that agents do half its AI research. Design had two stories, a Smashing framework for AI recommendations people can own and a free hand-drawn animation app. Made with AI is skipped because nothing cleared the bar, and Model Check covers image and video only because the LMArena pages returned 403.</div>
+    <div style="color:#8a8a8a;font-size:11px;letter-spacing:0.06em;padding-top:30px;">
+      Issue 56 &nbsp;·&nbsp; 11 sources &nbsp;·&nbsp; 5 MIN
+    </div>
+  </td></tr>
+
+  <!-- ============ SIGNALS ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-top:1px solid #d4d4d4;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Signals</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#e94f37;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Designing AI recommendations users can own</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Smashing Magazine &nbsp;·&nbsp; DESIGN</div>
+          <div style="padding-top:10px;">Victor Yocco's framework: show evidence, editable assumptions, impact previews and intervention controls, then record the rationale. Scale the friction to the risk of the action and freshness of the data.</div>
+          <a class="more" href="https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:#3f88c5;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Ex-Disney animator's free hand-drawn animation app targets beginners</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Creative Bloq &nbsp;·&nbsp; DESIGN</div>
+          <div style="padding-top:10px;">PaperPop runs in the browser, built with Aaron Blaise. The basic tier is free; Pro is a $25 one-time purchase, a rare non-subscription price for a creative tool.</div>
+          <a class="more" href="https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#44bba4;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Cognition brings Devin to iPhone and iPad</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI TOOLS</div>
+          <div style="padding-top:10px;">Start coding tasks, get push notifications when the agent needs input, then review and merge pull requests from a phone. Pro is $25.99 a month, Max $259.99.</div>
+          <a class="more" href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:#f4c046;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Meta's Muse Network lets your AI assistant talk to your friends' assistants</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">TechCrunch &nbsp;·&nbsp; AI</div>
+          <div style="padding-top:10px;">Linked assistants handle chores like finding a meeting time between trusted contacts. It is agent-to-agent coordination arriving in a consumer social product.</div>
+          <a class="more" href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="width:12px;height:12px;background:#8e6c8a;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Anthropic says AI agents now handle about half its AI research work</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">The Decoder &nbsp;·&nbsp; AI</div>
+          <div style="padding-top:10px;">Per Anthropic's internal data, agents do roughly half the company's AI research. It expects AI to start improving itself as early as next summer and is delaying its next major training run.</div>
+          <a class="more" href="https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">
+          <div style="width:12px;height:12px;background:#f26419;font-size:0;line-height:0;margin-bottom:14px;">&nbsp;</div>
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Amazon opens its product catalog to the Instinct AI assistant</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">The Decoder &nbsp;·&nbsp; AI</div>
+          <div style="padding-top:10px;">Amazon's Alexa for Shopping catalog now powers the Instinct assistant over iMessage and RCS. Recommendations reportedly include paid ads, and the chat cannot complete purchases.</div>
+          <a class="more" href="https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read source</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ MODEL CHECK ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Model Check</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Which model leads right now, by job</div>
+  </td></tr>
+  <tr><td class="pad" style="padding:16px 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;">Image generation</td>
+        <td class="col" valign="top" style="padding:0;">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">GPT Image 2.6 Sunburst (max)</div>
+          <div style="padding-top:4px;">Holds #1 at 1265 on Artificial Analysis, 37 points clear of GPT Image 2.6 Flare (max). &nbsp;<a class="more" href="https://artificialanalysis.ai/image/leaderboard/text-to-image" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Source</a></div>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+  <tr><td class="pad" style="padding:16px 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="26%" valign="top" style="width:26%;padding:0 16px 0 0;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;">Video generation</td>
+        <td class="col" valign="top" style="padding:0;">
+          <div style="font-size:13px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Muse Video 2 (720p)</div>
+          <div style="padding-top:4px;">Holds #1 at 1262 with audio, 54 points ahead of PixVerse V7. &nbsp;<a class="more" href="https://artificialanalysis.ai/video/leaderboard/text-to-video" style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;white-space:nowrap;">Source</a></div>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ PATTERN WATCH ============ -->
+  <tr><td style="background:#050505;padding:0;">
+    <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-23-feature.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
+  </td></tr>
+  <tr><td class="pad" style="background:#050505;padding:34px 40px 40px 40px;color:#e8e8e8;">
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding-bottom:26px;">Engraving with a view of the Crystal Palace Dinosaurs, Richard Owen, 1854, public domain, Wikimedia Commons</div>
+    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#8a8a8a;padding-bottom:20px;">Pattern Watch</div>
+    <div style="font-size:26px;line-height:1.2;text-transform:uppercase;letter-spacing:0.03em;font-weight:300;color:#ffffff;padding-bottom:10px;">One undo, human and agent</div>
+    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#8a8a8a;padding-bottom:18px;">Spotted in Varelyo</div>
+    <div style="color:#e8e8e8;">Varelyo's Inspector edits your React UI directly, and hands off to your agent when an edit needs more than it can do. One undo then reverts the whole edit, agent changes included. People never track who changed what, so a hand-off feels safe: reversal stays one predictable step.</div>
+    <div style="color:#e8e8e8;padding-top:14px;"><span style="color:#f4c046;font-weight:700;">Use it when</span> &nbsp;a person and an agent both edit the same artifact and the user should reverse any change in one step.</div>
+    <a class="more" href="https://varelyo.com/changelog" style="display:inline-block;margin-top:18px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#ffffff;text-decoration:none;border-bottom:1px solid #ffffff;padding-bottom:3px;">See it</a>
+  </td></tr>
+
+  <!-- ============ FROM THE COMMUNITY ============ -->
+  <tr><td style="padding:0;">
+    <img src="https://raw.githubusercontent.com/akilxasp/ai-digest/main/assets/2026-12-23-community.jpg" alt="" width="700" style="width:100%;max-width:700px;display:block;border:0;">
+  </td></tr>
+  <tr><td class="pad" style="padding:14px 40px 0 40px;">
+    <div style="font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#8a8a8a;">Ljubljana iz Tivolija, steel engraving, H. Lauterbach and W. French, c. 1855, public domain, Wikimedia Commons</div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">From the Community</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">What people are building and how they are working</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 22px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:0.04em;font-weight:400;color:#0a0a0a;">Distilled Kokoro TTS: 0.7 MB, 600-1200x realtime</div>
+          <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#6a6a6a;padding:10px 0 2px 0;">Hacker News · Show HN<br>233 points · 53 comments</div>
+          <div style="padding-top:10px;">Kokoro-82M distilled into a 0.7 MB in-browser engine, tuned with an AI agent. Apache-2.0 weights on Hugging Face; commenters liked it and nitpicked prosody.</div>
+          <a class="more" href="https://news.ycombinator.com/item?id=51000025" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">View thread</a>
+        </td>
+        <td class="col" width="50%" valign="top" style="width:50%;padding:26px 0 26px 22px;">&nbsp;</td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ TOOLBOX ============ -->
+  <tr><td class="pad" style="padding:26px 40px 22px 40px;border-bottom:1px solid #d4d4d4;background:#f4f4f4;">
+    <div style="font-size:13px;letter-spacing:0.30em;text-transform:uppercase;color:#0a0a0a;font-weight:700;">Toolbox</div>
+    <div style="font-size:10px;letter-spacing:0.10em;color:#6a6a6a;padding-top:8px;">Software putting AI to work in the background</div>
+  </td></tr>
+
+  <tr><td class="pad" style="padding:0 40px;border-bottom:1px solid #d4d4d4;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px 26px 0;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">dotHear</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Meeting notes and dictation · macOS</div>
+          <div style="padding-top:10px;">Transcribes calls without a bot joining, dictates into any app, and saves each meeting as a Markdown file with summaries. Free, open source, local.</div>
+          <a class="more" href="https://dothear.com/" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 18px;border-right:1px solid #d4d4d4;">
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">RenameClick</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">File organiser · macOS, Windows</div>
+          <div style="padding-top:10px;">Reads files and images, then suggests descriptive names and folders. Can watch Downloads, run on local AI, and exposes an MCP server.</div>
+          <a class="more" href="https://rename.click/" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+        </td>
+        <td class="col" width="33%" valign="top" style="width:33%;padding:26px 0 26px 18px;">
+          <div style="font-size:14px;text-transform:uppercase;letter-spacing:0.06em;font-weight:700;color:#0a0a0a;">Tidyshot</div>
+          <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#6a6a6a;padding:8px 0 0 0;">Screenshot organiser · macOS</div>
+          <div style="padding-top:10px;">Reads the text in each screenshot, files it by source app, makes it searchable, and can blur emails and private details before sharing.</div>
+          <a class="more" href="https://www.poteam.pro/products/tidyshot" style="display:inline-block;margin-top:12px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Visit</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- ============ LONG READ ============ -->
+  <tr><td class="pad" style="background:#f4c046;padding:32px 40px;color:#0a0a0a;">
+    <div style="font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;font-weight:700;padding-bottom:14px;">Long Read</div>
+    <div style="font-size:18px;line-height:1.3;text-transform:uppercase;letter-spacing:0.03em;color:#0a0a0a;">The scorpion and the mouse</div>
+    <div style="font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#3a3a3a;padding:10px 0 0 0;">Johan Fourie · Our Long Walk · 6 min</div>
+    <div style="color:#0a0a0a;padding-top:12px;">Asks whether cheaper creation means more creativity, setting generative AI beside the 1988 AKAI MPC60 sampler, falling stock-image sales and fewer illustrators posting on Pixiv. A short read, but the sampler comparison is a useful lens for the cheap-to-make debate.</div>
+    <a class="more" href="https://www.ourlongwalk.com/p/the-scorpion-and-the-mouse-fec" style="display:inline-block;margin-top:14px;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;border-bottom:1px solid #0a0a0a;padding-bottom:3px;">Read it</a>
+  </td></tr>
+
+  <!-- ============ ARCHIVE ============ -->
+  <tr><td class="pad" align="center" style="padding:40px;">
+    <a href="https://github.com/akilxasp/ai-digest/tree/main/digests" style="display:inline-block;border:1px solid #0a0a0a;border-radius:999px;padding:14px 34px;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#0a0a0a;text-decoration:none;">Open archive</a>
+  </td></tr>
+
+  <!-- ============ FOOTER ============ -->
+  <tr><td class="pad" style="background:#050505;padding:26px 40px;color:#8a8a8a;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;">
+    AI DIGEST — AUTOMATED DAILY BRIEF &nbsp;·&nbsp; 23 DECEMBER 2026
+  </td></tr>
+
+</table>
+
+</td></tr>
+</table>
+</body>
+</html>
